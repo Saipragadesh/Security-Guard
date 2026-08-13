@@ -1,0 +1,46 @@
+{
+  "project_info": {
+    "project_number": "123456789012",
+    "project_id": "secureguard-flutter-app",
+    "storage_bucket": "secureguard-flutter-app.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:123456789012:android:abcdef1234567890",
+        "android_client_info": {
+          "package_name": "com.example.flutter_application_1"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "123456789012-abcdefghijklmnopqrstuvwxyz12345.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyABCDEF1234567890abcdefghijklmnopqr"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "123456789012-abcdefghijklmnopqrstuvwxyz12345.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}\nPYO7e1J1wQ8E3qJZoKq9i5u3j8E7nKp4Y8q5e3j8F8nLq5Y8r6e4j8G9nMr6Z\n9s7e5j8H+nNs7aAu8e6j8I+nOt8aAv9e7j8J+nPu9aBw9e7j8K+nPv+aBx9e7\nj8L+nPv/aBy9f4j8M+nPwAaCx+f4j8N+nPwBaRx+f4j8OOjQwBaRx+f4j8OOjQ\nwCaRx+f4j8OOjQwDaRx+f4j8OOjQwEaRx+f4j8OOjQwFaRx+f4j8OOjQwGaRx+\nf4j8OOjQwHaRx+f4j8OOjQwIaRx+f4j8OOjQwJaRx+f4j8OOjQwKaRx+f4j8OOj\nQwLaRx+f4j8OOjQwMaRx+f4j8OOjQwNaRx+f4j8OOjQwOaRx+f4j8OOjQwPaRx+\nf4j8OOjQwQaRx+f4j8OOjQwRaRx+f4j8OOjQwSaRx+f4j8OOjQwTaRx+f4j8OOj\nQwUaRx+f4j8OOjQwVaRx+f4j8OOjQwWaRx+f4j8OOjQwXaRx+f4j8OOjQwYaRx+\nf4j8OOjQwZaRx+f4j8OOjQwaKECgYEA7Q5z2fXRt9X8Q1Z3J6zK7vJ8qQ1Z3q9\nJ9sQ2L9sR3O9R4w2d+uS5L9T5w3e+uS6M+T7O+T8O+UFR+wHs+uT8P+T9P+UFR\n+wHs+uT8P+T9P+UFR+wHs+uT8P+T9P+UFR+wHs+uT8P+T9P+UFR+wHs+uT8P+T\n9P+UFR+wHs+uT8P+T9P+UFR+wHs+uT8P+T9P+UFR+wHs+uT8P+T9P+UFR+wHs+u\nT8P+T9P+UFR+wHs+uT8P+T9P+UFR+wHs+uT8P+T9P+UFR+wHs+uT8CgYEA6dQ0\n3jT8+7Y/Z7U5Z7U5Z7U5Z7U5Z7U5Z7U5Z7U5Z7U5Z7U5Z7U5Z7U5Z7U5Z7U5Z7U\n5Z7U5Z7U5Z7U5Z7U5Z7U5Z7U5Z7U5Z7U5Z7U5Z7U5Z7U5Z7U5Z7U5Z7U5Z7U5Z\n7U5Z7U5Z7U5Z7U5Z7U5Z7U5Z7U5Z7U5Z7U5Z7U5Z7U5Z7U5Z7U5Z7U5Z7U5Z7U\n5Z7U5Z7U5Z7U5Z7U5Z7U5Z7U5Z7U5Z7U5Z7U5Z7U5Z7U5Z7U5Z7U5Z7U5Z7U5\nZ7U5Z7U5Z7U5Z7U5Z7U5Z7U5Z7U5Z7U5Z7U5Z7U5Z7U5Z7U5Z7U5Z7U5Z7U5Z\n7U5Z7U5Z7U5Z7U5Z7U5Z7U5Z7U5Z7U5Z7U5Z7U5Z7UCgYEAqq5V5L5V5L5V5L5\nV5L5V5L5V5L5V5L5V5L5V5L5V5L5V5L5V5L5V5L5V5L5V5L5V5L5V5L5V5L5V5L\n5V5L5V5L5V5L5V5L5V5L5V5L5V5L5V5L5V5L5V5L5V5L5V5L5V5L5V5L5V5L5V\n5L5V5L5V5L5V5L5V5L5V5L5V5L5V5L5V5L5V5L5V5L5V5L5V5L5V5L5V5L5V5L\nV5L5V5L5V5L5V5L5V5L5V5L5V5L5V5L5V5L5V5L5V5L5V5L5V5L5V5L5V5L5V5\nL5V5L5V5L5V5L5V5L5V5L5V5L5V5L5V5L5V5L5V5L5V5L5V5L5V5L5V5L5V5L\n5V5L5V5L5V5L5V5L5V5L5V5L5V5L5V5L5V5L5V5L5V5L5V5L5V5L5V5L5V5L5V\n5L5V5L5V5L5V5L5V5L5V5L5V5L5V5L5V5L5V5L5V5L5V5L5V5L5V5L5V5L5V5L\n5V5L5V5L5V5L5V5L5V5L5V5L5V5L5V5L5V5L5V5L5V5L5V5L5V5L5V5L5V5L5V\nQQIDAQAB\n-----END RSA PRIVATE KEY-----\n",
+  "client_email": "firebase-adminsdk-test@secureguard-flutter-app.iam.gserviceaccount.com",
+  "client_id": "123456789",
+  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+  "token_uri": "https://oauth2.googleapis.com/token",
+  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+  "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/firebase-adminsdk-test%40secureguard-flutter-app.iam.gserviceaccount.com"
+}
